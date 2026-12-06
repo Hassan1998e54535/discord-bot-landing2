@@ -1,4 +1,5 @@
 import type React from "react"
+import type { Metadata } from "next"
 import { Inter } from "next/font/google"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
@@ -6,11 +7,27 @@ import { LanguageProvider } from "@/lib/language-context"
 
 const inter = Inter({ subsets: ["latin", "arabic"] })
 
-export const metadata = {
-  title: "Discord Bot - بوت ديسكورد متكامل",
+export const metadata: Metadata = {
+  title: "CBot | بوت ديسكورد متكامل",
   description:
-    "بوت ديسكورد متطور يجمع بين الحماية، الموسيقى، الألعاب، والمزيد من الميزات المتقدمة في بوت واحد سهل الاستخدام.",
-    generator: 'v0.dev'
+    "اكتشف أدوات CBot لإدارة مجتمع Discord، بما فيها الحماية والدعم والموسيقى والألعاب.",
+  applicationName: "CBot",
+  keywords: ["CBot", "بوت ديسكورد", "Discord bot", "إدارة المجتمعات"],
+  openGraph: {
+    type: "website",
+    locale: "ar_JO",
+    alternateLocale: "en_US",
+    siteName: "CBot",
+    title: "CBot | بوت ديسكورد متكامل",
+    description:
+      "أدوات CBot للحماية والدعم والموسيقى والألعاب ضمن تجربة واحدة لإدارة مجتمع Discord.",
+  },
+  twitter: {
+    card: "summary",
+    title: "CBot | بوت ديسكورد متكامل",
+    description:
+      "أدوات CBot للحماية والدعم والموسيقى والألعاب ضمن تجربة واحدة لإدارة مجتمع Discord.",
+  },
 }
 
 export default function RootLayout({
